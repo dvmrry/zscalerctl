@@ -1,5 +1,5 @@
-# charm.land/lipgloss/v2 v2.0.6
-## explicit; go 1.25.0
+# charm.land/lipgloss/v2 v2.1.2
+## explicit; go 1.26.0
 charm.land/lipgloss/v2
 charm.land/lipgloss/v2/table
 # github.com/allegro/bigcache/v3 v3.2.0
@@ -9,10 +9,10 @@ github.com/allegro/bigcache/v3/queue
 # github.com/charmbracelet/colorprofile v0.4.3
 ## explicit; go 1.25.0
 github.com/charmbracelet/colorprofile
-# github.com/charmbracelet/ultraviolet v0.0.0-20260811164956-006e29f97886
-## explicit; go 1.25.0
+# github.com/charmbracelet/ultraviolet v0.0.0-20261229025949-248a43a2084f
+## explicit; go 1.26.0
 github.com/charmbracelet/ultraviolet
-# github.com/charmbracelet/x/ansi v0.11.8
+# github.com/charmbracelet/x/ansi v0.11.9
 ## explicit; go 1.24.2
 github.com/charmbracelet/x/ansi
 github.com/charmbracelet/x/ansi/kitty
@@ -93,8 +93,8 @@ github.com/mattn/go-colorable
 # github.com/mattn/go-isatty v0.0.20
 ## explicit; go 1.15
 github.com/mattn/go-isatty
-# github.com/mattn/go-runewidth v0.0.24
-## explicit; go 1.20
+# github.com/mattn/go-runewidth v0.0.30
+## explicit; go 1.23
 github.com/mattn/go-runewidth
 # github.com/mitchellh/go-testing-interface v1.14.1
 ## explicit; go 1.14
@@ -108,10 +108,10 @@ github.com/rivo/uniseg
 # github.com/spf13/cobra v1.10.2
 ## explicit; go 1.15
 github.com/spf13/cobra
-# github.com/spf13/pflag v1.0.10
+# github.com/spf13/pflag v1.1.0
 ## explicit; go 1.12
 github.com/spf13/pflag
-# github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e
+# github.com/xo/terminfo v1.0.0
 ## explicit; go 1.19
 github.com/xo/terminfo
 # github.com/zscaler/zscaler-sdk-go/v3 v3.8.58
@@ -316,7 +316,7 @@ github.com/zscaler/zscaler-sdk-go/v3/zscaler/ztw/services/workload_groups
 # golang.org/x/sync v0.22.0
 ## explicit; go 1.25.0
 golang.org/x/sync/errgroup
-# golang.org/x/sys v0.49.0
+# golang.org/x/sys v0.51.0
 ## explicit; go 1.26.0
 golang.org/x/sys/unix
 golang.org/x/sys/windows
